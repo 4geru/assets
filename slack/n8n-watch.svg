@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- n8n 見張り番: 夜通し見張るフクロウ -->
+  <rect width="512" height="512" fill="#e8e4f8"/>
+  <!-- 月 -->
+  <circle cx="410" cy="100" r="44" fill="#ffd66b"/>
+  <circle cx="430" cy="86" r="40" fill="#e8e4f8"/>
+  <!-- 体 -->
+  <path d="M136 220 Q136 120 256 120 Q376 120 376 220 L376 380 Q376 452 256 452 Q136 452 136 380 Z" fill="#7a5c9e" stroke="#2e2440" stroke-width="12" stroke-linejoin="round"/>
+  <!-- 耳 -->
+  <polygon points="150,170 160,92 212,140" fill="#7a5c9e" stroke="#2e2440" stroke-width="12" stroke-linejoin="round"/>
+  <polygon points="362,170 352,92 300,140" fill="#7a5c9e" stroke="#2e2440" stroke-width="12" stroke-linejoin="round"/>
+  <!-- おなか -->
+  <ellipse cx="256" cy="360" rx="84" ry="76" fill="#f3e9ff"/>
+  <path d="M214 330 L226 342 L238 330 M274 330 L286 342 L298 330 M244 362 L256 374 L268 362 M214 394 L226 406 L238 394 M274 394 L286 406 L298 394" fill="none" stroke="#b9a3d6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 目 -->
+  <circle cx="200" cy="230" r="54" fill="#ffffff" stroke="#2e2440" stroke-width="12"/>
+  <circle cx="312" cy="230" r="54" fill="#ffffff" stroke="#2e2440" stroke-width="12"/>
+  <circle cx="206" cy="232" r="24" fill="#2e2440"/>
+  <circle cx="318" cy="232" r="24" fill="#2e2440"/>
+  <circle cx="214" cy="222" r="8" fill="#ffffff"/>
+  <circle cx="326" cy="222" r="8" fill="#ffffff"/>
+  <!-- くちばし -->
+  <polygon points="242,276 270,276 256,302" fill="#ff9f43" stroke="#2e2440" stroke-width="8" stroke-linejoin="round"/>
+  <!-- 足 -->
+  <rect x="206" y="440" width="32" height="20" rx="8" fill="#ff9f43" stroke="#2e2440" stroke-width="8"/>
+  <rect x="274" y="440" width="32" height="20" rx="8" fill="#ff9f43" stroke="#2e2440" stroke-width="8"/>
+</svg>
