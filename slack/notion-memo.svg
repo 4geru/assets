@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 案 B: ロボットのキャラがメモ帳を持つ -->
+  <rect width="512" height="512" fill="#dff3ec"/>
+  <!-- アンテナ -->
+  <rect x="249" y="58" width="14" height="52" rx="7" fill="#2f4858"/>
+  <circle cx="256" cy="56" r="18" fill="#ff8a5b"/>
+  <!-- 頭 -->
+  <rect x="120" y="104" width="272" height="210" rx="70" fill="#ffffff" stroke="#2f4858" stroke-width="12"/>
+  <!-- 目 -->
+  <ellipse cx="200" cy="200" rx="22" ry="28" fill="#2f4858"/>
+  <ellipse cx="312" cy="200" rx="22" ry="28" fill="#2f4858"/>
+  <circle cx="207" cy="190" r="8" fill="#ffffff"/>
+  <circle cx="319" cy="190" r="8" fill="#ffffff"/>
+  <!-- ほっぺ -->
+  <ellipse cx="164" cy="250" rx="20" ry="12" fill="#ffb4a2"/>
+  <ellipse cx="348" cy="250" rx="20" ry="12" fill="#ffb4a2"/>
+  <!-- 口 -->
+  <path d="M232 254 Q256 278 280 254" fill="none" stroke="#2f4858" stroke-width="10" stroke-linecap="round"/>
+  <!-- メモ帳 -->
+  <rect x="150" y="300" width="212" height="180" rx="16" fill="#ffffff" stroke="#2f4858" stroke-width="12"/>
+  <rect x="150" y="300" width="212" height="40" rx="16" fill="#ff8a5b" stroke="#2f4858" stroke-width="12"/>
+  <rect x="182" y="370" width="148" height="12" rx="6" fill="#2f4858"/>
+  <rect x="182" y="404" width="148" height="12" rx="6" fill="#9fb3bd"/>
+  <rect x="182" y="438" width="104" height="12" rx="6" fill="#9fb3bd"/>
+  <!-- 手 -->
+  <circle cx="146" cy="392" r="28" fill="#ffffff" stroke="#2f4858" stroke-width="12"/>
+  <circle cx="366" cy="392" r="28" fill="#ffffff" stroke="#2f4858" stroke-width="12"/>
+</svg>
